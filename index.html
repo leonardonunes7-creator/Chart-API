@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparativo de Criptomoedas</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Dashboard de Criptomoedas</h1>
+    
+    <div class="container-principal">
+        
+        <div class="controles">
+            <button id="refreshButton">Atualizar Dados</button>
+        </div>
+
+        <h2>Preço (BRL) - Últimos 14 dias</h2>
+        
+        <canvas id="graficoAPI"></canvas>
+        
+        <p id="status">Carregando dados...</p>
+    </div>
+
+    <script src="script-api.js"></script>
+</body>
+</html>

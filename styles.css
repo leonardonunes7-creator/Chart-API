@@ -1,0 +1,76 @@
+/* --- Configurações Gerais --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6; /* Fundo levemente cinza */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Títulos --- */
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #34495e;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* --- Container Principal do Gráfico --- */
+.container-principal {
+    width: 100%;
+    max-width: 900px; /* Mais largo para o gráfico de comparação */
+    padding: 25px 30px;
+    background-color: #ffffff;
+    border-radius: 12px; /* Bordas mais suaves */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07); /* Sombra mais definida */
+    margin-top: 20px;
+}
+
+/* --- Controles (Botão) --- */
+.controles {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+button {
+    background-color: #007bff; /* Azul primário */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.2);
+}
+
+button:hover {
+    background-color: #0056b3; /* Azul mais escuro no hover */
+}
+
+button:active {
+    transform: scale(0.98); /* Efeito de clique */
+}
+
+/* --- Parágrafo de Status --- */
+#status {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    height: 20px; /* Altura fixa para não "pular" */
+    margin-top: 15px;
+}
